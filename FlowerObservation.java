@@ -1,4 +1,3 @@
-package cp2Project;
 
 public class FlowerObservation {
 	private double petalLength;
