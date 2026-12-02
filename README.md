@@ -14,4 +14,4 @@ Submitted Files:
 - Classifier.java : Interface with the classify() method.
 - KNNClassifier.java : Does the k-NN math (k = 3) to find the closest flowers and pick the species.
 - Main.java : Runs the program, tests the dataset, and asks the user to enter a new flower.
-- CP2project.pdf : Project report with the UML diagram, test screenshots, and complexity analysis.
+- knn-flower-classifier-report.pdf : Project report with the UML diagram, test screenshots, and complexity analysis.
