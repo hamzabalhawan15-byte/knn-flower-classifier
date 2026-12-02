@@ -1,4 +1,4 @@
-package cp2Project;
+
 import java.util.ArrayList;
 import java.util.InputMismatchException;
 import java.util.Scanner;
